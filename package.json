@@ -1,11 +1,16 @@
 {
   "name": "@rahul7878985-ops/aiai",
-  "version": "1.0.2",
-  "description": "nanoGPT source and documentation archive",
+  "version": "1.0.3",
+  "description": "Free, public nanoGPT source and documentation archive",
   "private": false,
   "license": "Unlicense",
+  "homepage": "https://github.com/rahul7878985-ops/aiai",
+  "bugs": {
+    "url": "https://github.com/rahul7878985-ops/aiai/issues"
+  },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
   },
   "repository": {
     "type": "git",
@@ -15,7 +20,9 @@
     "nanogpt",
     "gpt",
     "machine-learning",
-    "source-archive"
+    "source-archive",
+    "free",
+    "public"
   ],
   "files": [
     "LICENSE",
