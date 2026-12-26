@@ -1,9 +1,9 @@
 {
   "name": "@rahul7878985-ops/aiai",
-  "version": "1.0.1",
-  "description": "nanoGPT package",
+  "version": "1.0.2",
+  "description": "nanoGPT source and documentation archive",
   "private": false,
-  "license": "MIT",
+  "license": "Unlicense",
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   },
@@ -11,11 +11,16 @@
     "type": "git",
     "url": "git+https://github.com/rahul7878985-ops/aiai.git"
   },
+  "keywords": [
+    "nanogpt",
+    "gpt",
+    "machine-learning",
+    "source-archive"
+  ],
   "files": [
-    "*.py",
-    "*.md",
-    "config",
-    "data",
-    "LICENSE"
+    "LICENSE",
+    "README.md",
+    "README_count_tokens.md",
+    "package.json"
   ]
 }
