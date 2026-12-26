@@ -1,0 +1,21 @@
+{
+  "name": "@rahul7878985-ops/aiai",
+  "version": "1.0.0",
+  "description": "nanoGPT package",
+  "private": false,
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rahul7878985-ops/aiai.git"
+  },
+  "files": [
+    "*.py",
+    "*.md",
+    "config",
+    "data",
+    "LICENSE"
+  ]
+}
